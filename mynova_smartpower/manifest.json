@@ -1,0 +1,11 @@
+{
+  "domain": "mynova_smartpower",
+  "name": "MYNOVA SmartPower",
+  "version": "1.0.0",
+  "config_flow": true,
+  "documentation": "https://github.com/Tomosawa/MYNOVA-SmartPower",
+  "requirements": ["aiohttp"],
+  "dependencies": [],
+  "codeowners": ["@Tomosawa"],
+  "iot_class": "local_polling"
+}
