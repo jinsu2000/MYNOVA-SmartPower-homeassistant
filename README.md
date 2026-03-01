@@ -1,6 +1,6 @@
 # MYNOVA SmartPower Home Assistant 组件
 
-此组件允许您将MYNOVA SmartPower设备集成到Home Assistant中。它提供对电源状态的控制，并显示各种传感器数据，如电压、电流、功率和温度。
+此组件允许您将MYNOVA SmartPower设备集成到Home Assistant中。它提供对电源状态的控制，并显示各种传感器数据，如电压、电流、功率和温度。原项目开源地址：https://github.com/Tomosawa/MYNOVA-SmartPower    https://oshwhub.com/tomosawa/mynova-smartpower
 
 ## 功能
 
@@ -10,7 +10,6 @@
 - 监控温度（3个传感器）
 - 监控风扇速度
 - 监控运行时间
-- 监控能量使用量（本月和上月）
 
 ## 安装
 
@@ -56,8 +55,6 @@ mynova_smartpower:
 - `sensor.mynova_smartpower_temperature_3` - 温度3
 - `sensor.mynova_smartpower_fan_speed` - 风扇速度
 - `sensor.mynova_smartpower_run_time` - 运行时间
-- `sensor.mynova_smartpower_monthly_energy` - 本月能量使用量
-- `sensor.mynova_smartpower_last_month_energy` - 上月能量使用量
 
 ## 故障排除
 
@@ -65,7 +62,3 @@ mynova_smartpower:
 - 检查IP地址是否正确。
 - 验证设备的Web界面是否可通过 `http://<ip_address>` 访问。
 - 检查Home Assistant日志中的错误信息。
-
-## 相关项目
-
-此组件是为 [MYNOVA SmartPower](https://github.com/Tomosawa/MYNOVA-SmartPower) 项目开发的，该项目是一个开源硬件项目，旨在创建一个用于DELL服务器PSU的智能电源提取盒。
